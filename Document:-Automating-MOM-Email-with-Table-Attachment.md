@@ -3,6 +3,7 @@ The aim of this VBA code is to automate the process of sending an email containi
 
 **GitHub LINK** : [Auto MOM Mail](https://github.com/Gem-kabirS/Automation/blob/main/MOM%20Auto%20Mail)
 
+## Process:
 1. Initialize Variables:
 * > OutlookApp: Object to create an Outlook application instance.
 > * OutlookMail: Object to create a new email item.
@@ -19,8 +20,8 @@ The aim of this VBA code is to automate the process of sending an email containi
 3. Copy Table Data:
 > * If the table exists, copy the data from the MOM table.
 4. Fetch Recipients:
-* > Find the last row with data in Sheet2 Column A.
-* > Concatenate all the email addresses from Sheet2 into a single string separated by semicolons.
+> * Find the last row with data in Sheet2 Column A.
+> * Concatenate all the email addresses from Sheet2 into a single string separated by semicolons.
 5. Create Email:
 > * Create a new email item using Outlook.
 > * Set the email's To field to the concatenated list of recipients.
@@ -35,3 +36,4 @@ The aim of this VBA code is to automate the process of sending an email containi
 > * Send the email to all recipients.
 8. Clean Up:
 > * Release the Outlook email and application objects.
+
