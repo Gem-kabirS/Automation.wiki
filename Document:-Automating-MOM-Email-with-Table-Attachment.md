@@ -1,9 +1,9 @@
-**# AIM**
+### AIM:
 The aim of this VBA code is to automate the process of sending an email containing a table (MOM - Minutes of Meeting) to a list of recipients. The email should include the MOM table and a predefined email body. The list of recipients' email addresses is fetched from Sheet2 in the same Excel workbook.
 
 **GitHub LINK** : [Auto MOM Mail](https://github.com/Gem-kabirS/Automation/blob/main/MOM%20Auto%20Mail)
 
-## Process:
+# Process:
 1. Initialize Variables:
 * > OutlookApp: Object to create an Outlook application instance.
 > * OutlookMail: Object to create a new email item.
