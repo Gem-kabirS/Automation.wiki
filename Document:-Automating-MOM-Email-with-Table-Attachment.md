@@ -37,3 +37,30 @@ The aim of this VBA code is to automate the process of sending an email containi
 8. Clean Up:
 > * Release the Outlook email and application objects.
 
+
+# Instructions to Use:
+1. Setup:
+> * Ensure that the Excel workbook contains a sheet named Sheet1 with the MOM table.
+> * Ensure that Sheet2 contains a list of email addresses in Column A.
+2. Run the Code:
+> * Open the VBA editor in Excel (Press Alt + F11).
+> * Insert a new module (Right-click on any existing module -> Insert -> Module).
+> * Paste the provided VBA code into the new module.
+> * Run the code by pressing F5 or clicking on the Run button.
+3. Review:
+> * After running the code, review the emails in the Outlook Outbox to ensure everything is correct before sending.
+
+# Prerequisites for Running the VBA Code:
+1. Excel Workbook:
+> * Save the Excel file in .xlsm format to enable macros.
+2. Data Setup:
+> * Create a table in Sheet1 named Table_YYYY_MM_DD containing the MOM details.
+3. Email Recipient List:
+> * Store recipient email addresses in Sheet2, Column A, each in a separate row.
+4. VBA Environment:
+> * Enable macros in Excel's Trust Center settings.
+> * Open VBA editor (Alt + F11) and insert the provided code into a new module.
+5. Email Client:
+> * Ensure Microsoft Outlook is installed on your computer.
+6. System Requirements:
+> * The code is compatible with Microsoft Excel 2010 and newer versions.
